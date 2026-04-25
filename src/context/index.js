@@ -1,1 +1,1 @@
-export { FilterProvider, useFilter } from "./FilterContext";
+export { useFilter, FilterProvider } from "./FilterContext";
